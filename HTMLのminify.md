@@ -1,0 +1,3 @@
+# HTMLをminifyする
+
+HTMLをminifyするとどうなるか。
